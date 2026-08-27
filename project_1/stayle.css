@@ -1,8 +1,11 @@
-#a1{
-    counter-reset: none;
+#a{
+
+    border-collapse: collapse;
+
+
+}
+
+#A2{
     text-align: center;
-    margin: 0%;
-    border: solid 3px;
-    color: brown;
-    
+    text-decoration: double;
 }
